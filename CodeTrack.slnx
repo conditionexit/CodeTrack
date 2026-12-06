@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CodeTrack/CodeTrack.csproj" />
+  <Project Path="CodeTrackPart2/CodeTrackPart2.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ip7yDzHisKA=",
+  "success": true,
+  "projectFilePath": "/home/admin_test/RiderProjects/CodeTrack/CodeTrackPart2/CodeTrackPart2.csproj",
+  "expectedPackageFiles": [
+    "/home/admin_test/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/home/admin_test/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/home/admin_test/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.15/microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

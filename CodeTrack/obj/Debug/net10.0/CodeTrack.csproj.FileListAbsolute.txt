@@ -1,0 +1,16 @@
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack.deps.json
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack.runtimeconfig.json
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack.dll
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack.pdb
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.GeneratedMSBuildEditorConfig.editorconfig
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.AssemblyInfoInputs.cache
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.AssemblyInfo.cs
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.csproj.CoreCompileInputs.cache
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.dll
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/refint/CodeTrack.dll
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.pdb
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.genruntimeconfig.cache
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/ref/CodeTrack.dll
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/bin/Debug/net10.0/CodeTrack.runtimeconfig.dev.json
+/home/admin_test/RiderProjects/CodeTrack/CodeTrack/obj/Debug/net10.0/CodeTrack.csproj.Up2Date

@@ -1,0 +1,50 @@
+[
+  {
+    "FullName": "Aysel M\u0259mm\u0259dova",
+    "Email": "aysel@code.edu.az",
+    "GroupName": "Backend",
+    "Gpa": 94.5,
+    "IsActive": true,
+    "Id": 1
+  },
+  {
+    "FullName": "Murad \u018Fliyev",
+    "Email": "murad@code.edu.az",
+    "GroupName": "Data",
+    "Gpa": 91,
+    "IsActive": true,
+    "Id": 2
+  },
+  {
+    "FullName": "Leyla H\u0259s\u0259nova",
+    "Email": "leyla@code.edu.az",
+    "GroupName": "Frontend",
+    "Gpa": 86,
+    "IsActive": true,
+    "Id": 3
+  },
+  {
+    "FullName": "Tural \u0130smay\u0131lov",
+    "Email": "tural@code.edu.az",
+    "GroupName": "Data",
+    "Gpa": 96,
+    "IsActive": false,
+    "Id": 4
+  },
+  {
+    "FullName": "R\u0259\u015Fad Quliyev",
+    "Email": "resad@code.edu.az",
+    "GroupName": "Backend",
+    "Gpa": 92,
+    "IsActive": true,
+    "Id": 5
+  },
+  {
+    "FullName": "Nigar K\u0259rimova",
+    "Email": "nigar@code.edu.az",
+    "GroupName": "Frontend",
+    "Gpa": 89.5,
+    "IsActive": true,
+    "Id": 6
+  }
+]
